@@ -1,22 +1,20 @@
-<h1 align="center">Hi, I’m Rohit Rautela 👋</h1>
-<p align="center">I build shopping experiences in JavaScript and solve algorithm problems in C++.</p>
-<p align="center">
-  <a href="https://github.com/rohitrautela05/ShopKart">ShopKart</a> ·
-  <a href="https://github.com/rohitrautela05/CEP_Project_React">React marketplace</a> ·
-  <a href="https://github.com/rohitrautela05/neetcode-submissions">C++ solutions</a>
-</p>
+![Rohit Rautela — Full-stack development and computer vision](./profile.svg)
 
-## 🛒 Inside ShopKart
+Hi, I’m Rohit 👋 I build full-stack apps in JavaScript and solve algorithm problems in C++.
 
-What happens when two people try to buy the last item in stock?
+## What I’m working on
 
-In [ShopKart](https://github.com/rohitrautela05/ShopKart), the server checks cart quantities and uses atomic updates to reduce inventory. Each checkout attempt can only be used once, so a second click can’t submit the same order twice.
+**SilentSpeak** &nbsp; · &nbsp; *Private project*
 
-`Node.js`  `Express`  `MongoDB`  `EJS`
+**[ShopKart](https://github.com/rohitrautela05/ShopKart)** &nbsp; · &nbsp; *Full-stack e-commerce*
 
-## More of my work
+What if two shoppers try to buy the last item at the same time? In my e-commerce app, the server uses atomic inventory updates to handle competing orders. Single-use checkout attempts also guard against accidental double clicks.
 
-| Project | What to explore |
-| --- | --- |
-| [React marketplace](https://github.com/rohitrautela05/CEP_Project_React/blob/main/src/App.jsx) | A storefront and course catalog built with React, with products and orders saved in the browser. |
-| [NeetCode solutions](https://github.com/rohitrautela05/neetcode-submissions) | My C++ practice, including [grouping anagrams](https://github.com/rohitrautela05/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-0.cpp) and detecting duplicates. |
+`Node.js` · `Express` · `MongoDB` · `EJS`
+
+## More public work
+
+| Explore | What’s inside |
+| :--- | :--- |
+| [React marketplace](https://github.com/rohitrautela05/CEP_Project_React/blob/main/src/App.jsx) | A storefront and course catalog that saves products and orders in the browser. |
+| [C++ solutions](https://github.com/rohitrautela05/neetcode-submissions) | My data structures and algorithms practice. Start with [grouping anagrams](https://github.com/rohitrautela05/neetcode-submissions/blob/main/Data%20Structures%20%26%20Algorithms/anagram-groups/submission-0.cpp). |
